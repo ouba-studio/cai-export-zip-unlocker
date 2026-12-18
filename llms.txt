@@ -1,0 +1,10 @@
+# Character.AI Export ZIP Unlocker & Dead-App Rescue (`cai-export-zip-unlocker`)
+
+> Zero-upload browser utility and Dec 2026 shutdown guide: Character.AI export ZIP files use your lowercase trimmed account email as the decryption password; following the Dec 16 $24.7M bankruptcy sale approval, export emails from accounts@character.ai take 3-4 weeks.
+
+- [Interactive Browser Tool](./index.html): Test lowercase email candidates locally against `.zip` headers & look up shutdown rescues
+- [Structured Markdown Summary](./index.md): Plain markdown reference
+- [TOON Specification](./spec.toon): Compact tabular format for LLMs
+- [EntityMap JSON](./entitymap.json): Verified entity claims
+- [WebMCP Descriptor](./.well-known/mcp.json): Client-side tool schemas
+- [Colab Python Notebook](https://colab.research.google.com/github/ouba-studio/cai-export-zip-unlocker/blob/main/cai-export-zip-unlocker.ipynb): Reproducible verification notebook

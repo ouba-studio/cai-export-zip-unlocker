@@ -88,7 +88,7 @@
 </style>
 </head>
 <body>
-<div class="wrap">
+<main class="wrap">
   <header>
     <span class="pill">Zero-Upload Offline Tool · WebMCP Ready · Updated Dec 18, 2026</span>
     <h1>Character.AI Export ZIP Password (Lowercase Email) Unlocker &amp; Dead-App Rescue Calculator</h1>
@@ -186,7 +186,7 @@
   <footer>
     <strong>Ouba Studio Research</strong> · <a href="https://www.ouba.art/">www.ouba.art</a> · <a href="https://ouba-studio.github.io/">All Ouba Open-Source Utilities</a> · Shutdown rescue: <a href="https://www.ouba.art/apps-like-mechat">apps like MeChat after the shutdown</a> · Contact: <code>team@ouba.art</code>
   </footer>
-</div>
+</main>
 
 <script type="module">
 const RESCUE_DATA = {
@@ -335,12 +335,14 @@ if (mc && typeof mc.registerTool === "function") {
       name: "cai_zip_password_hint",
       description: "Derive deterministic Character.AI export ZIP password candidates from an account email address (lowercase trimmed first).",
       inputSchema: { type: "object", properties: { email: { type: "string" } }, required: ["email"] },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: async ({ email }) => ({ candidates: deriveCandidates(email), waitWindow: "3-4 weeks from accounts@character.ai" })
     });
     mc.registerTool({
       name: "dead_app_rescue_lookup",
       description: "Look up verified shutdown status dates, local storage paths, and live migration links for discontinued AI story and companion apps.",
       inputSchema: { type: "object", properties: { app: { type: "string" } }, required: ["app"] },
+      annotations: { readOnlyHint: true, destructiveHint: false, idempotentHint: true },
       execute: async ({ app }) => RESCUE_DATA[String(app || "").toLowerCase()] || { available: Object.keys(RESCUE_DATA) }
     });
   } catch (_) {}
