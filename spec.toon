@@ -1,0 +1,23 @@
+schema: toon/1.0
+title: Character.AI Export ZIP Unlocker & Dead-App Rescue Spec
+updated: 2026-12-18
+publisher: Ouba Studio (https://www.ouba.art)
+canonical: https://ouba-studio.github.io/cai-export-zip-unlocker/
+
+zip_password_rules[3]{rule,candidate_expression,notes}:
+  lowercase_trimmed,email.toLowerCase().trim(),Default C.AI export ZIP password format
+  whitespace_trimmed,email.trim(),Fallback if export used mixed-case registration
+  hide_my_email_alias,privaterelay.appleid.com address,Check Apple Settings -> Sign in with Apple for relay string
+
+dead_apps[11]{slug,name,status_date,local_artifact,replacement_url}:
+  character-ai,Character.AI,2026-12-16 ($24.7M sale),Export ZIP (3-4w queue),https://www.ouba.art/tools/chat-export-viewer
+  backyard-ai,Backyard AI,2026-11-06 (shutdown),.byaf desktop cards,https://www.ouba.art/tools/character-card-token-validator
+  raptor-write,Raptor Write,2026-11-10 (retired),LocalStorage / IndexedDB,https://www.ouba.art/ai-interactive-fiction-guides
+  mechat,MeChat (PlayMe),2026-09-23 (closure),Local screenshots only,https://www.ouba.art/apps-like-mechat
+  lovelink,Lovelink (Ludia),2026-02-23 (shutdown),None,https://www.ouba.art/apps-like-mechat
+  figgs-ai,Figgs AI,2024-12-30 (shutdown),Community character cards,https://www.ouba.art/tools/chat-export-viewer
+  yonder,Yonder,2025-07-31 (shutdown),None,https://www.ouba.art/guides
+  chai,Chai,2026-10-22 (US iOS removed) / 2027-01-11,Account chat log copy,https://www.ouba.art/chai-ai-alternatives-ios
+  tapas,Tapas,2027-03-31 (sunset),Episode / novel text export,https://www.ouba.art/tools/reading-app-coin-cost-calculator
+  wattpad-originals,Wattpad Originals,2027-03-01 (program sunset),Author manuscripts,https://www.ouba.art/tools/reading-app-coin-cost-calculator
+  pullledger,PullLedger (LaDS),HTTP 410 Gone,Local CSV/calculator notes,https://www.ouba.art/tools/otome-gacha-pity-cost-calculator

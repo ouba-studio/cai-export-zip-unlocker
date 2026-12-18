@@ -1,0 +1,35 @@
+{
+  "schema_version": "2026-02",
+  "name": "Ouba Character.AI Export ZIP & Dead-App Rescue",
+  "homepage": "https://ouba-studio.github.io/cai-export-zip-unlocker/",
+  "tools": [
+    {
+      "name": "cai_zip_password_hint",
+      "description": "Derive normalized Character.AI export ZIP password candidates (lowercase trimmed email rules) and inspection steps without transmitting files or passwords.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "email": {
+            "type": "string",
+            "description": "Account email address associated with the Character.AI export."
+          }
+        },
+        "required": ["email"]
+      }
+    },
+    {
+      "name": "dead_app_rescue_lookup",
+      "description": "Return verified shutdown dates, local backup locations, and live migration destinations for discontinued AI companion and interactive story apps.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "app": {
+            "type": "string",
+            "description": "App slug or name (character-ai, backyard-ai, raptor-write, mechat, lovelink, figgs-ai, yonder, chai, tapas, wattpad-originals, pullledger)."
+          }
+        },
+        "required": ["app"]
+      }
+    }
+  ]
+}
