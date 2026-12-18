@@ -1,7 +1,8 @@
 {
-  "name": "cai-export-zip-unlocker",
-  "version": "1.0.0",
-  "description": "Diagnose Character.AI password-locked export ZIPs (lowercase email rule), read offline JSON chat backups, and plan dead-app migrations.",
+  "name": "ouba-chat-export-recovery",
+  "displayName": "Ouba Chat Export Recovery",
+  "version": "1.0.1",
+  "description": "Troubleshoot encrypted AI chat export ZIP archives (lowercase email rule), read offline JSON backups, and migrate stories locally.",
   "author": {
     "name": "Ouba Studio",
     "url": "https://www.ouba.art"
@@ -11,10 +12,10 @@
   "license": "MIT",
   "icon": "./.claude-plugin/icon.png",
   "keywords": [
-    "character-ai",
     "chat-export",
     "archive-recovery",
     "data-portability",
-    "interactive-fiction"
+    "interactive-fiction",
+    "ouba"
   ]
 }
